@@ -174,11 +174,7 @@ const homeDivisionPhotos=[
  'https://images.pexels.com/photos/5940721/pexels-photo-5940721.jpeg?auto=compress&cs=tinysrgb&w=800',
  'https://images.pexels.com/photos/15953855/pexels-photo-15953855.jpeg?auto=compress&cs=tinysrgb&w=800'
 ];
-const packPhotos=[
- 'https://images.pexels.com/photos/13779108/pexels-photo-13779108.jpeg?auto=compress&cs=tinysrgb&w=900',
- 'https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=900',
- 'https://images.pexels.com/photos/5078587/pexels-photo-5078587.jpeg?auto=compress&cs=tinysrgb&w=900'
-];
+const packPhotos=['/images/product-studio-light.webp','/images/product-light.webp','/images/product-dark.webp'];
 function home(){
  const enabledPacks=(product?.packs||[]).filter(p=>p.enabled);
  const pack=enabledPacks.find(p=>p.stock)||enabledPacks[0];
@@ -189,7 +185,7 @@ function home(){
    <div class="lk-slide lk-slide-burst is-active">
     <div class="wrap lk-burst-grid">
      <a class="lk-burst-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-      <img src="https://images.pexels.com/photos/13779108/pexels-photo-13779108.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Natural calcium nutrition container and scoop">
+      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
      </a>
      <div class="lk-burst-copy">
       <h1>Weak Knees?<br>Daily Fatigue?</h1>
@@ -207,7 +203,7 @@ function home(){
        <img src="https://images.pexels.com/photos/4127704/pexels-photo-4127704.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Fresh glass of warm milk">
       </div>
       <a class="lk-campaign-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-       <img src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Natural nutrition jar and spoon">
+       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
       </a>
       <div class="lk-campaign-seal">
        <div class="lk-seal-badge">
@@ -251,7 +247,7 @@ function home(){
   ${cards.length===1?`<div class="lk-single-product">
    <a class="lk-single-media" href="#product">
     <span class="lk-badge">${cards[0].stock>0?'PRE-LAUNCH':'OUT OF STOCK'}</span>
-    <img src="${packPhotos[0]}" loading="lazy" alt="${h(cards[0].name)}">
+    <img src="/images/product-studio-light.webp" loading="lazy" alt="${h(cards[0].name)}">
    </a>
    <div class="lk-single-copy">
     <p class="lk-kicker-dark">FEATURED PRODUCT</p>
