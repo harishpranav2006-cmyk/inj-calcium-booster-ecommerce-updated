@@ -1423,3 +1423,33 @@ body>footer{background:#123b2a;padding:28px 0 18px}
 footer .footer-grid{padding:0 0 18px;gap:24px}
 footer .footer-grid a.footerShop{display:inline;background:transparent;color:#dceedb;font:500 14px/1.6 var(--sans);padding:0;border-radius:0;outline:0}
 footer .footer-grid a.footerShop:hover{color:#fff;background:transparent;outline:0}
+
+/* === Strict Lakshmi Krishna Naturals Edge-to-Edge Zero-Gap Polish === */
+:root{--page-spacing:16px;--section-spacing:18px}
+body:not(.portal-active) main{--rhythm:18px;--gutter:14px}
+.wrap{width:min(1400px,calc(100% - 24px));margin:auto}
+header{border-bottom:1px solid #ececec}
+.nav{min-height:60px;gap:16px}
+.wordmark small{display:none}
+.lk-slide-burst{padding:18px 0 36px}
+.lk-burst-jar img{max-height:330px}
+.lk-campaign-hero{background:radial-gradient(circle at 50% 55%,#fff 0%,#fdf6eb 65%,#f5ebd8 100%);padding:12px 0 34px}
+.lk-campaign-stage{max-width:1240px;gap:20px}
+.lk-campaign-title{font-size:clamp(42px,6.8vw,78px);margin:0 0 8px}
+.lk-campaign-jar img{max-height:310px}
+.lk-campaign-side-photo{max-width:340px}
+.lk-campaign-side-photo img{height:250px}
+.lk-hero-d2c{padding:18px 0 34px}
+.lk-products{padding:16px 0}
+.lk-single-product{padding:16px;gap:20px}
+.lk-split-banner{padding:20px 0}
+.lk-split-grid{gap:24px}
+.lk-split-media img{height:300px}
+.lk-audience{padding:18px 0}
+.lk-aud-grid,.lk-rev-grid{gap:14px}
+.lk-aud-img{height:180px}
+.lk-aud-body{padding:14px}
+.lk-reviews-highlight{padding:22px 0}
+.lk-reviews-highlight .lk-rev-grid{margin-bottom:14px}
+body>footer{padding:22px 0 14px}
+footer .footer-grid{padding:0 0 14px;gap:18px}
