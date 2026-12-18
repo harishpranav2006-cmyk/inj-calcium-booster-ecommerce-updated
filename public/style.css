@@ -1453,3 +1453,11 @@ header{border-bottom:1px solid #ececec}
 .lk-reviews-highlight .lk-rev-grid{margin-bottom:14px}
 body>footer{padding:22px 0 14px}
 footer .footer-grid{padding:0 0 14px;gap:18px}
+
+/* === Zero Scroll Latency + Force Instrument Sans + Lakshmi Krishna Exact Colors === */
+html{scroll-behavior:auto!important}
+html,body,h1,h2,h3,h4,p,a,button,input,select,textarea,li,span,strong,blockquote{font-family:"Instrument Sans",system-ui,-apple-system,sans-serif!important}
+h1,h2,h3,h4{font-weight:600!important;letter-spacing:-.02em!important}
+.lk-split-banner{background:#e4f2e8}
+.lk-products,.lk-audience{background:#fff}
+.lk-single-product{background:#f7f8f2}

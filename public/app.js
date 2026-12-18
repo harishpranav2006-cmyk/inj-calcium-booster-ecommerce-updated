@@ -246,7 +246,7 @@ function home(){
  <section class="lk-products lk-reveal" aria-labelledby="shopBestsellers"><div class="wrap">
   ${cards.length===1?`<div class="lk-single-product">
    <a class="lk-single-media" href="#product">
-    <span class="lk-badge">${cards[0].stock>0?'PRE-LAUNCH':'OUT OF STOCK'}</span>
+    <span class="lk-badge">${cards[0].stock>0?'IN STOCK':'OUT OF STOCK'}</span>
     <img src="/images/product-studio-light.webp" loading="lazy" alt="${h(cards[0].name)}">
    </a>
    <div class="lk-single-copy">
@@ -264,7 +264,7 @@ function home(){
   </div>`:`<div class="lk-head"><div><p class="lk-kicker-dark">FEATURED PRODUCT</p><h2 id="shopBestsellers">INJ Calcium Booster</h2></div><a href="#product">Full Nutrition &amp; Details →</a></div>
   <div class="lk-prod-grid" style="grid-template-columns:repeat(${Math.min(cards.length,3)},1fr)">${cards.map((p,i)=>`<article class="lk-prod-card">
    <a class="lk-prod-media" href="#product">
-    <span class="lk-badge">${p.stock>0?'PRE-LAUNCH':'OUT OF STOCK'}</span>
+    <span class="lk-badge">${p.stock>0?'IN STOCK':'OUT OF STOCK'}</span>
     <img src="${packPhotos[i%packPhotos.length]}" loading="lazy" alt="${h(p.name)}">
    </a>
    <div class="lk-prod-body">
@@ -276,7 +276,7 @@ function home(){
   </article>`).join('')}</div>`}
  </div></section>
  <section class="lk-split-banner lk-reveal" aria-labelledby="whyUseTitle"><div class="wrap lk-split-grid">
-  <div class="lk-split-media"><img src="https://images.pexels.com/photos/11459334/pexels-photo-11459334.jpeg?auto=compress&cs=tinysrgb&w=900" loading="lazy" alt="Grandfather and grandson sharing a healthy morning meal"></div>
+  <div class="lk-split-media"><img src="https://images.pexels.com/photos/8878536/pexels-photo-8878536.jpeg?auto=compress&cs=tinysrgb&w=900" loading="lazy" alt="Woman enjoying a warm healthy drink in a sunlit kitchen"></div>
   <div class="lk-split-copy">
    <p class="lk-kicker-dark">WHY WE USE THIS PRODUCT</p>
    <h2 id="whyUseTitle">Why families choose INJ Calcium Booster every day</h2>
@@ -699,19 +699,13 @@ function initHeroSlider(){
  dots.forEach(d=>d.addEventListener('click',()=>{clearInterval(heroSlideTimer);go(Number(d.dataset.slide));heroSlideTimer=setInterval(()=>go(current+1),5000);}));
 }
 
-let lenisInstance=null;
 function initSmoothMotion(){
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- if(window.Lenis&&!lenisInstance){
-  lenisInstance=new window.Lenis({duration:1.05,smoothWheel:true});
-  const raf=t=>{lenisInstance.raf(t);requestAnimationFrame(raf);};
-  requestAnimationFrame(raf);
- }
  if(window.gsap&&window.ScrollTrigger){
   window.gsap.registerPlugin(window.ScrollTrigger);
   window.ScrollTrigger.getAll().forEach(st=>st.kill());
   document.querySelectorAll('.lk-reveal').forEach(el=>{
-   window.gsap.fromTo(el,{y:18,opacity:0},{y:0,opacity:1,duration:0.65,ease:'power2.out',clearProps:'transform',scrollTrigger:{trigger:el,start:'top 88%',once:true}});
+   window.gsap.fromTo(el,{y:14,opacity:0},{y:0,opacity:1,duration:0.45,ease:'power2.out',clearProps:'transform',scrollTrigger:{trigger:el,start:'top 92%',once:true}});
   });
  }
 }
