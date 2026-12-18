@@ -1568,3 +1568,17 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-btn,.lk-banner-hotspot,.lk-prod-buy .btn,.lk-aud-card,.lk-rev-card,.lk-single-media{transition:transform .18s cubic-bezier(.22,1,.36,1),box-shadow .2s ease}
 .lk-btn:active,.lk-prod-buy .btn:active,.lk-aud-card:active,.lk-rev-card:active{transform:scale(.97)!important}
 .lk-rev-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(0,0,0,.24)}
+
+/* === Clean In-Place Buy Now Hover (No Left Sweep) + Extra-Tight Spacing === */
+.lk-single-actions .btn::before,.lk-single-actions .btn::after,.btn::before,.btn::after{content:none!important;display:none!important}
+.lk-single-actions .btn,.lk-prod-buy .btn{background:#1f5a3d;color:#fff;border-color:#1f5a3d;transition:background .18s ease,transform .15s ease,box-shadow .18s ease}
+.lk-single-actions .btn:hover,.lk-prod-buy .btn:hover{background:#123b2a;transform:translateY(-2px);box-shadow:0 8px 18px rgba(18,59,42,.2)}
+.lk-single-actions .btn:active,.lk-prod-buy .btn:active{transform:scale(.97)}
+.lk-products{padding:6px 0}
+.lk-single-product{padding:10px 14px;gap:16px}
+.lk-split-banner{padding:10px 0}
+.lk-split-grid{gap:18px}
+.lk-audience{padding:10px 0}
+.lk-head,.lk-rev-head{margin-bottom:8px}
+.lk-aud-grid,.lk-rev-grid{gap:10px}
+.lk-reviews-highlight{padding:12px 0}
