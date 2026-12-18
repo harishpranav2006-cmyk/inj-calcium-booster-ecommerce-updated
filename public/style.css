@@ -1640,3 +1640,4 @@ footer .footer-grid,footer .footer-bottom{position:relative;z-index:2}
 .lk-aud-card:nth-child(2) .lk-aud-img img{animation-delay:-3.5s}
 .lk-aud-card:nth-child(3) .lk-aud-img img{animation-delay:-7s}
 @media(prefers-reduced-motion:reduce){.lk-banner-link img,.lk-split-media img,.lk-aud-img img{animation:none}}
+.lk-hotspot-inside{right:7%;bottom:24.5%;width:24%;height:12%}
