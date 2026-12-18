@@ -1556,3 +1556,15 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-reviews-highlight{padding:16px 0}
 .lk-reviews-highlight .lk-rev-grid{margin-bottom:12px}
 .lk-aud-card{transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}.lk-aud-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(18,59,42,.12)}.lk-aud-img img{transition:transform .45s cubic-bezier(.22,1,.36,1)}.lk-aud-card:hover .lk-aud-img img{transform:scale(1.05)}
+
+/* === Medium Hero Height, Tight Spacing & Tactile Touching Effects === */
+.lk-banner-link img{width:100%;height:460px;max-height:460px;object-fit:cover;object-position:center;display:block}
+@media(max-width:900px){.lk-banner-link img{height:320px;max-height:320px}}
+@media(max-width:600px){.lk-banner-link img{height:220px;max-height:220px}}
+.lk-products{padding:8px 0}
+.lk-split-banner{padding:12px 0}
+.lk-audience{padding:12px 0}
+.lk-reviews-highlight{padding:14px 0}
+.lk-btn,.lk-banner-hotspot,.lk-prod-buy .btn,.lk-aud-card,.lk-rev-card,.lk-single-media{transition:transform .18s cubic-bezier(.22,1,.36,1),box-shadow .2s ease}
+.lk-btn:active,.lk-prod-buy .btn:active,.lk-aud-card:active,.lk-rev-card:active{transform:scale(.97)!important}
+.lk-rev-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(0,0,0,.24)}
