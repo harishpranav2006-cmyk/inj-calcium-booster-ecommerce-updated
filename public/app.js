@@ -183,6 +183,12 @@ function home(){
  return `<section class="lk-slider" aria-label="Featured highlights">
   <div class="lk-slides" id="lkSlides">
    <div class="lk-slide lk-banner-slide is-active">
+    <a class="lk-banner-link" href="#product" aria-label="What's Inside INJ Calcium Booster — Shop Now">
+     <img src="/images/banners/hero-inside.jpg" alt="What's Inside INJ Calcium Booster — Calcium, Vitamin D, Magnesium and Minerals">
+    </a>
+    <a class="lk-banner-hotspot lk-hotspot-inside" href="#product" aria-label="Shop Now"></a>
+   </div>
+   <div class="lk-slide lk-banner-slide">
     <a class="lk-banner-link" href="#product" aria-label="Nourish Your Strength — Shop Now">
      <img src="/images/banners/hero-nourish.jpg" alt="Nourish Your Strength — INJ Calcium Booster natural bone and joint support">
     </a>
@@ -200,6 +206,7 @@ function home(){
    <div class="lk-slide-dots" id="lkSlideDots">
     <button type="button" class="lk-dot is-active" data-slide="0" aria-label="Slide 1"></button>
     <button type="button" class="lk-dot" data-slide="1" aria-label="Slide 2"></button>
+    <button type="button" class="lk-dot" data-slide="2" aria-label="Slide 3"></button>
    </div>
    <button type="button" id="lkNextSlide" class="lk-slide-arrow" aria-label="Next slide">›</button>
   </div>
