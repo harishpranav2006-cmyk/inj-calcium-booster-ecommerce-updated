@@ -197,8 +197,8 @@ function home(){
       <div class="lk-inside-underline" aria-hidden="true"></div>
       <p>Calcium, Vitamin D,<br>Magnesium &amp; Minerals</p>
      </div>
-     <a class="lk-inside-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
+     <a class="lk-inside-jar lk-inside-card" href="#product" aria-label="Shop INJ Calcium Booster">
+      <img src="/images/nutrition-label.jpg" alt="INJ Calcium Booster preparation method and nutrition details">
      </a>
      <div class="lk-inside-right">
       <div class="lk-inside-item">
