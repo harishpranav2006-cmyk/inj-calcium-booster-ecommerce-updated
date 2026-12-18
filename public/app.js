@@ -182,74 +182,17 @@ function home(){
  setTimeout(()=>{initSmoothMotion();initHeroSlider();},0);
  return `<section class="lk-slider" aria-label="Featured highlights">
   <div class="lk-slides" id="lkSlides">
-   <div class="lk-slide lk-slide-inside is-active">
-    <div class="lk-inside-arc" aria-hidden="true">
-     <div class="lk-arc-pill"><strong>638.5 mg</strong><span>Calcium</span></div>
-     <div class="lk-arc-pill"><strong>29.25 mcg</strong><span>Vitamin D</span></div>
-     <div class="lk-arc-pill"><strong>96.5 mg</strong><span>Magnesium</span></div>
-     <div class="lk-arc-pill"><strong>10.23 g</strong><span>Protein</span></div>
-     <div class="lk-arc-pill"><strong>607.8 mg</strong><span>Potassium</span></div>
-     <div class="lk-arc-pill"><strong>247.4 mg</strong><span>Phosphorus</span></div>
-    </div>
-    <div class="wrap lk-inside-grid">
-     <div class="lk-inside-left">
-      <h1>What’s<br>Inside?</h1>
-      <div class="lk-inside-underline" aria-hidden="true"></div>
-      <p>Calcium, Vitamin D,<br>Magnesium &amp; Minerals</p>
-     </div>
-     <a class="lk-inside-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
-     </a>
-     <div class="lk-inside-right">
-      <div class="lk-inside-item">
-       <span class="lk-inside-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10h10l-1 10H8L7 10ZM9 10V6a3 3 0 0 1 6 0v4"/></svg></span>
-       <div class="lk-inside-sep" aria-hidden="true"></div>
-       <div><strong>25g + 250ml<br>Milk Mix</strong></div>
-      </div>
-      <div class="lk-inside-item">
-       <span class="lk-inside-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></span>
-       <div class="lk-inside-sep" aria-hidden="true"></div>
-       <div><strong>Bone &amp; Joint<br>Support</strong></div>
-      </div>
-      <a class="lk-inside-cta" href="#product">Shop Now</a>
-     </div>
-    </div>
+   <div class="lk-slide lk-banner-slide is-active">
+    <a class="lk-banner-link" href="#product" aria-label="Nourish Your Strength — Shop Now">
+     <img src="/images/banners/hero-nourish.jpg" alt="Nourish Your Strength — INJ Calcium Booster natural bone and joint support">
+    </a>
+    <a class="lk-banner-hotspot lk-hotspot-nourish" href="#product" aria-label="Shop Now"></a>
    </div>
-   <div class="lk-slide lk-campaign-hero">
-    <div class="wrap lk-campaign-inner">
-     <h2 class="lk-campaign-title">Scoop. Stir. Sip.</h2>
-     <div class="lk-campaign-stage">
-      <div class="lk-campaign-side-photo lk-prep-photo">
-       <img src="/images/nutrition-label.jpg" alt="INJ Calcium Booster preparation method and nutrition details">
-      </div>
-      <a class="lk-campaign-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
-      </a>
-      <div class="lk-campaign-seal">
-       <div class="lk-seal-badge">
-        <span>Per Serving</span>
-        <strong>638.5 mg<br>Calcium</strong>
-        <small>29.25 mcg Vitamin D</small>
-       </div>
-       <a class="lk-btn lk-btn-black" href="#product">Shop Now →</a>
-      </div>
-     </div>
-    </div>
-   </div>
-   <div class="lk-slide lk-slide-morning">
-    <div class="wrap lk-morning-grid">
-     <div class="lk-morning-visual">
-      <a class="lk-morning-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
-      </a>
-      <img class="lk-morning-milk" src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Natural green nutrition powder and spoon">
-     </div>
-     <div class="lk-morning-copy">
-      <h2>Shake Up<br>Your Morning</h2>
-      <p>Mix 25g into 250ml warm milk<br>for daily bone &amp; joint support</p>
-      <a class="lk-morning-cta" href="#product">Shop Now</a>
-     </div>
-    </div>
+   <div class="lk-slide lk-banner-slide">
+    <a class="lk-banner-link" href="#product" aria-label="How to Prepare INJ Calcium Booster — Shop Now">
+     <img src="/images/banners/hero-prepare.jpg" alt="How to Prepare INJ Calcium Booster — Mix 25g powder into 250ml milk">
+    </a>
+    <a class="lk-banner-hotspot lk-hotspot-prepare" href="#product" aria-label="Shop Now"></a>
    </div>
   </div>
   <div class="lk-slider-controls" aria-label="Hero slide controls">
@@ -257,7 +200,6 @@ function home(){
    <div class="lk-slide-dots" id="lkSlideDots">
     <button type="button" class="lk-dot is-active" data-slide="0" aria-label="Slide 1"></button>
     <button type="button" class="lk-dot" data-slide="1" aria-label="Slide 2"></button>
-    <button type="button" class="lk-dot" data-slide="2" aria-label="Slide 3"></button>
    </div>
    <button type="button" id="lkNextSlide" class="lk-slide-arrow" aria-label="Next slide">›</button>
   </div>
