@@ -1646,3 +1646,20 @@ footer .footer-grid,footer .footer-bottom{position:relative;z-index:2}
 .lk-banner-link img,.lk-bg-inside .lk-banner-link img{width:100%;height:auto;max-height:calc(100svh - 102px);object-fit:contain;display:block}
 .lk-hotspot-inside{right:18%;bottom:24.5%;width:18%;height:12%}.lk-hotspot-nourish{right:12%;bottom:3%;width:18%;height:14%}.lk-hotspot-prepare{right:20%;bottom:16%;width:17%;height:13%}
 .lk-banner-link img,.lk-bg-inside .lk-banner-link img{width:100%;height:min(560px,calc(100svh - 142px));max-height:calc(100svh - 142px);object-fit:cover;object-position:center;display:block}
+
+/* === Tactile Touching Effects Across All Homepage Boxes, Images & Buttons === */
+.lk-single-product,.lk-single-media,.lk-split-media,.lk-aud-card,.lk-rev-card,.lk-prod-card,.lk-family-inj-badge{transition:transform .25s cubic-bezier(.22,1,.36,1),box-shadow .25s ease,border-color .25s ease;-webkit-tap-highlight-color:transparent}
+.lk-single-product:hover,.lk-split-media:hover,.lk-aud-card:hover,.lk-rev-card:hover,.lk-prod-card:hover{transform:translateY(-4px);box-shadow:0 14px 32px rgba(18,59,42,.15);border-color:#5d9b62}
+.lk-single-media:hover{border-color:#5d9b62;box-shadow:0 10px 24px rgba(18,59,42,.12)}
+.lk-family-inj-badge:hover{transform:translateY(-3px) scale(1.02);box-shadow:0 12px 26px rgba(18,59,42,.26)}
+.lk-single-product:active,.lk-single-media:active,.lk-split-media:active,.lk-aud-card:active,.lk-rev-card:active,.lk-prod-card:active,.lk-family-inj-badge:active{transform:scale(.985)!important}
+
+.lk-single-media img,.lk-split-media img,.lk-aud-img img,.lk-prod-media img{transition:transform .35s cubic-bezier(.22,1,.36,1),filter .25s ease}
+.lk-single-media:hover img,.lk-split-media:hover img,.lk-aud-card:hover .lk-aud-img img,.lk-prod-card:hover .lk-prod-media img{transform:scale(1.06)!important;filter:brightness(1.03)}
+.lk-single-media:active img,.lk-split-media:active img,.lk-aud-card:active .lk-aud-img img,.lk-prod-card:active .lk-prod-media img{transform:scale(.98)!important}
+.lk-banner-frame:active .lk-banner-link img{transform:scale(.995)!important}
+
+.lk-btn,.lk-head-cta,.lk-single-actions .btn,.lk-prod-buy .btn,.lk-slide-arrow,.ann-arrow{transition:transform .16s cubic-bezier(.22,1,.36,1),box-shadow .2s ease,background-color .2s ease;-webkit-tap-highlight-color:transparent}
+.lk-btn:hover,.lk-head-cta:hover,.lk-single-actions .btn:hover,.lk-prod-buy .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(18,59,42,.24)}
+.lk-slide-arrow:hover,.ann-arrow:hover{transform:scale(1.15)}
+.lk-btn:active,.lk-head-cta:active,.lk-single-actions .btn:active,.lk-prod-buy .btn:active,.lk-slide-arrow:active,.ann-arrow:active{transform:scale(.94)!important;box-shadow:0 2px 8px rgba(18,59,42,.18)}
