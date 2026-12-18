@@ -244,7 +244,7 @@ function home(){
   </article>`).join('')}</div>`}
  </div></section>
  <section class="lk-split-banner lk-reveal" aria-labelledby="whyUseTitle"><div class="wrap lk-split-grid">
-  <div class="lk-split-media"><img src="/images/nutrition-label.jpg" loading="lazy" alt="INJ Calcium Booster preparation method and nutrition details"></div>
+  <div class="lk-split-media"><img src="/images/family-kitchen.jpg" loading="lazy" alt="Indian family preparing INJ Calcium Booster in warm milk in their kitchen"></div>
   <div class="lk-split-copy">
    <p class="lk-kicker-dark">WHY WE USE THIS PRODUCT</p>
    <h2 id="whyUseTitle">Why families choose INJ Calcium Booster every day</h2>
