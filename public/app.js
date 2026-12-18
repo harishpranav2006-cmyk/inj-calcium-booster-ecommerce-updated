@@ -183,11 +183,19 @@ function home(){
  return `<section class="lk-slider" aria-label="Featured highlights">
   <div class="lk-slides" id="lkSlides">
    <div class="lk-slide lk-slide-inside is-active">
+    <div class="lk-inside-arc" aria-hidden="true">
+     <div class="lk-arc-pill"><strong>638.5 mg</strong><span>Calcium</span></div>
+     <div class="lk-arc-pill"><strong>29.25 mcg</strong><span>Vitamin D</span></div>
+     <div class="lk-arc-pill"><strong>96.5 mg</strong><span>Magnesium</span></div>
+     <div class="lk-arc-pill"><strong>10.23 g</strong><span>Protein</span></div>
+     <div class="lk-arc-pill"><strong>607.8 mg</strong><span>Potassium</span></div>
+     <div class="lk-arc-pill"><strong>247.4 mg</strong><span>Phosphorus</span></div>
+    </div>
     <div class="wrap lk-inside-grid">
      <div class="lk-inside-left">
       <h1>What’s<br>Inside?</h1>
       <div class="lk-inside-underline" aria-hidden="true"></div>
-      <p>Calcium (638.5 mg),<br>Vitamin D, Magnesium &amp; Zinc</p>
+      <p>Calcium, Vitamin D,<br>Magnesium &amp; Minerals</p>
      </div>
      <a class="lk-inside-jar" href="#product" aria-label="Shop INJ Calcium Booster">
       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
@@ -195,13 +203,15 @@ function home(){
      <div class="lk-inside-right">
       <div class="lk-inside-item">
        <span class="lk-inside-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10h10l-1 10H8L7 10ZM9 10V6a3 3 0 0 1 6 0v4"/></svg></span>
-       <div><strong>25g + 250ml Milk</strong><span>Quick daily mix</span></div>
+       <div class="lk-inside-sep" aria-hidden="true"></div>
+       <div><strong>25g + 250ml<br>Milk Mix</strong></div>
       </div>
       <div class="lk-inside-item">
        <span class="lk-inside-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></span>
-       <div><strong>Bone &amp; Joint Care</strong><span>10.23g Protein · 244.5 kcal</span></div>
+       <div class="lk-inside-sep" aria-hidden="true"></div>
+       <div><strong>Bone &amp; Joint<br>Support</strong></div>
       </div>
-      <a class="lk-morning-cta" href="#product">Shop Now</a>
+      <a class="lk-inside-cta" href="#product">Shop Now</a>
      </div>
     </div>
    </div>
