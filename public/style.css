@@ -1485,3 +1485,22 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-campaign-seal{justify-self:center;width:100%;max-width:340px}
 .lk-seal-badge{width:200px;height:200px}
 .lk-aud-img img{object-position:center 20%}
+
+/* === Lakshmi Krishna "What's Inside?" Hero Slide + Prep Chip === */
+.lk-slide-inside{background:radial-gradient(circle at 50% 50%,#fffefb 0%,#fdf4e2 65%,#f7e6c4 100%);padding:26px 0 46px}
+.lk-inside-grid{display:grid;grid-template-columns:1fr auto 1fr;gap:32px;align-items:center}
+.lk-inside-left{text-align:left}
+.lk-inside-left h1{font-size:clamp(40px,5vw,64px)!important;line-height:1.02!important;color:#123b2a!important;margin:0 0 10px}
+.lk-inside-underline{width:140px;height:4px;border-radius:999px;background:#5d9b62;margin:0 0 14px}
+.lk-inside-left p{font-size:clamp(18px,2vw,24px);line-height:1.3;font-weight:600;color:#1f5a3d;margin:0}
+.lk-inside-jar img{max-height:330px;width:auto;object-fit:contain;filter:drop-shadow(0 20px 30px rgba(18,59,42,.2));animation:gentleFloat 4.2s ease-in-out infinite}
+.lk-inside-right{display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.lk-inside-item{display:flex;align-items:center;gap:14px}
+.lk-inside-icon{width:52px;height:52px;border-radius:50%;border:2px solid #123b2a;background:#fff;color:#123b2a;display:grid;place-items:center;flex-shrink:0}
+.lk-inside-icon svg{width:24px;height:24px}
+.lk-inside-item strong{display:block;font-size:18px;color:#123b2a;line-height:1.15}
+.lk-inside-item span{font-size:13.5px;color:#53645a;font-weight:500}
+.lk-morning-copy h2{font-size:clamp(38px,5vw,60px)!important;line-height:1.04!important;color:#0e4f28!important;margin:0}
+.lk-campaign-side-photo{position:relative}
+.lk-prep-chip{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(18,59,42,.92);color:#fff;font-size:12.5px;font-weight:600;padding:7px 12px;border-radius:6px;text-align:center}
+@media(max-width:900px){.lk-inside-grid{grid-template-columns:1fr;text-align:center;gap:20px}.lk-inside-left{text-align:center}.lk-inside-underline{margin:0 auto 14px}.lk-inside-right{align-items:center}.lk-inside-jar img{max-height:240px}}

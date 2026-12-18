@@ -182,17 +182,25 @@ function home(){
  setTimeout(()=>{initSmoothMotion();initHeroSlider();},0);
  return `<section class="lk-slider" aria-label="Featured highlights">
   <div class="lk-slides" id="lkSlides">
-   <div class="lk-slide lk-slide-morning is-active">
-    <div class="wrap lk-morning-grid">
-     <div class="lk-morning-visual">
-      <a class="lk-morning-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
-      </a>
-      <img class="lk-morning-milk" src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Natural green nutrition powder and spoon">
+   <div class="lk-slide lk-slide-inside is-active">
+    <div class="wrap lk-inside-grid">
+     <div class="lk-inside-left">
+      <h1>What’s<br>Inside?</h1>
+      <div class="lk-inside-underline" aria-hidden="true"></div>
+      <p>Calcium (638.5 mg),<br>Vitamin D, Magnesium &amp; Zinc</p>
      </div>
-     <div class="lk-morning-copy">
-      <h1>Shake Up<br>Your Morning</h1>
-      <p>Food-Based Calcium Powder for<br>Daily Bone &amp; Joint Care</p>
+     <a class="lk-inside-jar" href="#product" aria-label="Shop INJ Calcium Booster">
+      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
+     </a>
+     <div class="lk-inside-right">
+      <div class="lk-inside-item">
+       <span class="lk-inside-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 10h10l-1 10H8L7 10ZM9 10V6a3 3 0 0 1 6 0v4"/></svg></span>
+       <div><strong>25g + 250ml Milk</strong><span>Quick daily mix</span></div>
+      </div>
+      <div class="lk-inside-item">
+       <span class="lk-inside-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10Z"/></svg></span>
+       <div><strong>Bone &amp; Joint Care</strong><span>10.23g Protein · 244.5 kcal</span></div>
+      </div>
       <a class="lk-morning-cta" href="#product">Shop Now</a>
      </div>
     </div>
@@ -203,31 +211,34 @@ function home(){
      <div class="lk-campaign-stage">
       <div class="lk-campaign-side-photo">
        <img src="https://images.pexels.com/photos/8004566/pexels-photo-8004566.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Natural calcium nutrition powder with wooden scoop">
+       <span class="lk-prep-chip">25g Powder + 250ml Milk · Stir Well</span>
       </div>
       <a class="lk-campaign-jar" href="#product" aria-label="Shop INJ Calcium Booster">
        <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
       </a>
       <div class="lk-campaign-seal">
        <div class="lk-seal-badge">
-        <span>100% Food-Based</span>
-        <strong>Daily<br>Calcium</strong>
-        <small>${pack?money(pack.price):''}</small>
+        <span>Per Serving</span>
+        <strong>638.5 mg<br>Calcium</strong>
+        <small>29.25 mcg Vitamin D</small>
        </div>
        <a class="lk-btn lk-btn-black" href="#product">Shop Now →</a>
       </div>
      </div>
     </div>
    </div>
-   <div class="lk-slide lk-slide-burst">
-    <div class="wrap lk-burst-grid">
-     <a class="lk-burst-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
-     </a>
-     <div class="lk-burst-copy">
-      <h2>Weak Knees?<br>Daily Fatigue?</h2>
-      <div class="lk-pill-outline">Food-based daily calcium powder</div>
-      <div class="lk-pill-solid">Easy Warm-Milk Mix</div>
-      <a class="lk-pill-cta" href="#product">Shop Now</a>
+   <div class="lk-slide lk-slide-morning">
+    <div class="wrap lk-morning-grid">
+     <div class="lk-morning-visual">
+      <a class="lk-morning-jar" href="#product" aria-label="Shop INJ Calcium Booster">
+       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
+      </a>
+      <img class="lk-morning-milk" src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Natural green nutrition powder and spoon">
+     </div>
+     <div class="lk-morning-copy">
+      <h2>Shake Up<br>Your Morning</h2>
+      <p>Mix 25g into 250ml warm milk<br>for daily bone &amp; joint support</p>
+      <a class="lk-morning-cta" href="#product">Shop Now</a>
      </div>
     </div>
    </div>
@@ -253,9 +264,9 @@ function home(){
     <h2 id="shopBestsellers">INJ Calcium Booster — ${h(cards[0].name)}</h2>
     <p class="lk-single-desc">Formulated for adults and elders looking for a simple, reliable daily calcium habit without complicated pills or schedules.</p>
     <ul class="lk-single-list">
-     <li>Clear nutrition panel &amp; serving directions on every jar</li>
-     <li>Smooth texture for warm milk or water</li>
-     <li>One-time purchase — no subscriptions</li>
+     <li><strong>Preparation:</strong> Mix 25g powder thoroughly into 250ml milk</li>
+     <li><strong>Key Nutrients:</strong> 638.5 mg Calcium · 96.5 mg Magnesium · 29.25 mcg Vitamin D</li>
+     <li><strong>Balanced Nutrition:</strong> 10.23 g Protein · 607.8 mg Potassium · 244.5 kcal</li>
     </ul>
     <div class="lk-single-price"><strong>${money(cards[0].price)}</strong><span>${cards[0].stock>0?cards[0].stock+' jars available':'Restocking'}</span></div>
     <div class="lk-single-actions">${buyControl(cards[0])}<a class="lk-btn lk-btn-outline" href="#product">Full Nutrition &amp; Gallery</a></div>
