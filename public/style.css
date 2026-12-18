@@ -1524,3 +1524,4 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-inside-item strong{font-size:clamp(20px,2.1vw,26px);line-height:1.12;color:#123b2a}
 .lk-inside-cta{display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(180deg,#ffd538 0%,#f0b400 100%);color:#123b2a;border-radius:999px;padding:14px 48px;font-size:24px;font-weight:700!important;box-shadow:0 12px 24px rgba(18,59,42,.18);text-align:center;transition:transform .15s ease}
 .lk-inside-cta:hover{transform:translateY(-2px)}
+.lk-split-media{background:#fff;padding:12px;border:1px solid var(--line)}.lk-split-media img{height:auto;max-height:440px;object-fit:contain;margin:auto}
