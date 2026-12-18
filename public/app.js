@@ -250,7 +250,7 @@ function home(){
   </article>`).join('')}</div>`}
  </div></section>
  <section class="lk-split-banner lk-reveal" aria-labelledby="whyUseTitle"><div class="wrap lk-split-grid">
-  <div class="lk-split-media"><img src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=900" loading="lazy" alt="Preparing natural green calcium nutrition powder in a bowl with wooden scoop"></div>
+  <div class="lk-split-media"><img src="/images/people/family-dining.jpg" loading="lazy" alt="Family sitting together at the dining table sharing a healthy meal"></div>
   <div class="lk-split-copy">
    <p class="lk-kicker-dark">WHY WE USE THIS PRODUCT</p>
    <h2 id="whyUseTitle">Why families choose INJ Calcium Booster every day</h2>
@@ -264,7 +264,7 @@ function home(){
   </div>
  </div></section>
  <section class="lk-audience lk-reveal" aria-labelledby="audienceTitle"><div class="wrap">
-  <div class="lk-head"><div><p class="lk-kicker-dark">WHO IT IS MADE FOR</p><h2 id="audienceTitle">Built for every active stage of life</h2></div><a href="#product">Choose Your Pack →</a></div>
+  <div class="lk-head"><div><p class="lk-kicker-dark">WHO IT IS MADE FOR</p><h2 id="audienceTitle">Built for every active stage of life</h2></div><a class="lk-head-cta" href="#product">Choose Your Pack →</a></div>
   <div class="lk-aud-grid">
    <article class="lk-aud-card">
     <div class="lk-aud-img"><img src="/images/people/adults.jpg" loading="lazy" alt="Indian adults practicing morning stretching outdoors"></div>
