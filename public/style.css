@@ -1621,3 +1621,8 @@ body>footer{position:relative;overflow:hidden;background:#0e2e21}
 .footer-bg-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;opacity:.24;z-index:0;pointer-events:none}
 footer .footer-grid,footer .footer-bottom{position:relative;z-index:2}
 .lk-hotspot-inside{right:18%;bottom:24.5%;width:18%;height:12%}.lk-hotspot-nourish{right:21%;bottom:13%;width:14%;height:13%}.lk-hotspot-prepare{right:26.5%;bottom:24%;width:14%;height:13%}
+
+/* === Clean Unstreaked Screen-Fit Hero Banners === */
+.lk-banner-frame{display:inline-block;width:auto;max-width:1080px;position:relative;vertical-align:top}
+.lk-banner-link img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+.lk-hotspot-inside{right:7%;bottom:24.5%;width:24%;height:12%}.lk-hotspot-nourish{right:11.5%;bottom:13%;width:18%;height:13%}.lk-hotspot-prepare{right:19%;bottom:24%;width:18%;height:13%}
