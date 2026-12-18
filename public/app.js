@@ -202,7 +202,7 @@ function home(){
      <h2 class="lk-campaign-title">Scoop. Stir. Sip.</h2>
      <div class="lk-campaign-stage">
       <div class="lk-campaign-side-photo">
-       <img src="https://images.pexels.com/photos/5078587/pexels-photo-5078587.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Natural green calcium nutrition powder with scooper">
+       <img src="https://images.pexels.com/photos/8004566/pexels-photo-8004566.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Natural calcium nutrition powder with wooden scoop">
       </div>
       <a class="lk-campaign-jar" href="#product" aria-label="Shop INJ Calcium Booster">
        <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
