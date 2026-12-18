@@ -197,8 +197,8 @@ function home(){
       <div class="lk-inside-underline" aria-hidden="true"></div>
       <p>Calcium, Vitamin D,<br>Magnesium &amp; Minerals</p>
      </div>
-     <a class="lk-inside-jar lk-inside-card" href="#product" aria-label="Shop INJ Calcium Booster">
-      <img src="/images/nutrition-label.jpg" alt="INJ Calcium Booster preparation method and nutrition details">
+     <a class="lk-inside-jar" href="#product" aria-label="Shop INJ Calcium Booster">
+      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
      </a>
      <div class="lk-inside-right">
       <div class="lk-inside-item">
@@ -219,9 +219,8 @@ function home(){
     <div class="wrap lk-campaign-inner">
      <h2 class="lk-campaign-title">Scoop. Stir. Sip.</h2>
      <div class="lk-campaign-stage">
-      <div class="lk-campaign-side-photo">
-       <img src="https://images.pexels.com/photos/8004566/pexels-photo-8004566.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Natural calcium nutrition powder with wooden scoop">
-       <span class="lk-prep-chip">25g Powder + 250ml Milk · Stir Well</span>
+      <div class="lk-campaign-side-photo lk-prep-photo">
+       <img src="/images/nutrition-label.jpg" alt="INJ Calcium Booster preparation method and nutrition details">
       </div>
       <a class="lk-campaign-jar" href="#product" aria-label="Shop INJ Calcium Booster">
        <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
