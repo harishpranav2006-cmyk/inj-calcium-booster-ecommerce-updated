@@ -1555,3 +1555,4 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-aud-body{padding:12px}
 .lk-reviews-highlight{padding:16px 0}
 .lk-reviews-highlight .lk-rev-grid{margin-bottom:12px}
+.lk-aud-card{transition:transform .28s cubic-bezier(.22,1,.36,1),box-shadow .28s ease}.lk-aud-card:hover{transform:translateY(-5px);box-shadow:0 16px 32px rgba(18,59,42,.12)}.lk-aud-img img{transition:transform .45s cubic-bezier(.22,1,.36,1)}.lk-aud-card:hover .lk-aud-img img{transform:scale(1.05)}

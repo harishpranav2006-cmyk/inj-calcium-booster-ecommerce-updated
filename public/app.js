@@ -687,5 +687,9 @@ function initSmoothMotion(){
   document.querySelectorAll('.lk-reveal').forEach(el=>{
    window.gsap.fromTo(el,{y:14,opacity:0},{y:0,opacity:1,duration:0.45,ease:'power2.out',clearProps:'transform',scrollTrigger:{trigger:el,start:'top 92%',once:true}});
   });
+  const audCards=document.querySelectorAll('.lk-aud-card');
+  if(audCards.length){
+   window.gsap.fromTo(audCards,{y:24,opacity:0,scale:0.98},{y:0,opacity:1,scale:1,duration:0.55,stagger:0.14,ease:'power2.out',clearProps:'transform',scrollTrigger:{trigger:'.lk-aud-grid',start:'top 88%',once:true}});
+  }
  }
 }
