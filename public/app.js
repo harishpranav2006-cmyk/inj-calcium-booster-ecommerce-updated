@@ -182,16 +182,18 @@ function home(){
  setTimeout(()=>{initSmoothMotion();initHeroSlider();},0);
  return `<section class="lk-slider" aria-label="Featured highlights">
   <div class="lk-slides" id="lkSlides">
-   <div class="lk-slide lk-slide-burst is-active">
-    <div class="wrap lk-burst-grid">
-     <a class="lk-burst-jar" href="#product" aria-label="Shop INJ Calcium Booster">
-      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
-     </a>
-     <div class="lk-burst-copy">
-      <h1>Weak Knees?<br>Daily Fatigue?</h1>
-      <div class="lk-pill-outline">Food-based daily calcium powder</div>
-      <div class="lk-pill-solid">Easy Warm-Milk Mix</div>
-      <a class="lk-pill-cta" href="#product">Shop Now</a>
+   <div class="lk-slide lk-slide-morning is-active">
+    <div class="wrap lk-morning-grid">
+     <div class="lk-morning-visual">
+      <a class="lk-morning-jar" href="#product" aria-label="Shop INJ Calcium Booster">
+       <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
+      </a>
+      <img class="lk-morning-milk" src="https://images.pexels.com/photos/4127704/pexels-photo-4127704.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fresh glass of milk">
+     </div>
+     <div class="lk-morning-copy">
+      <h1>Shake Up<br>Your Morning</h1>
+      <p>Food-Based Calcium Powder for<br>Daily Bone &amp; Joint Care</p>
+      <a class="lk-morning-cta" href="#product">Shop Now</a>
      </div>
     </div>
    </div>
@@ -216,19 +218,16 @@ function home(){
      </div>
     </div>
    </div>
-   <div class="lk-slide lk-hero-d2c">
-    <div class="wrap lk-hero-d2c-grid">
-     <div class="lk-hero-d2c-copy">
-      <p class="lk-kicker-dark">INJ HEALTH &amp; NUTRITION · VELLORE, INDIA</p>
-      <h2>Pure Food-Based<br>Daily Calcium.</h2>
-      <p class="lk-hero-lead">Stir one scoop into warm milk or water for effortless daily bone and joint nourishment—crafted for adults, women, and active lifestyles.</p>
-      <div class="lk-hero-actions">
-       <a class="lk-btn lk-btn-black" href="#product">Shop INJ Calcium Booster</a>
-       <a class="lk-btn lk-btn-outline" href="#about">How It Works</a>
-      </div>
-     </div>
-     <div class="lk-hero-d2c-media">
-      <img class="lk-hero-photo" src="https://images.pexels.com/photos/8004566/pexels-photo-8004566.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Natural food-based nutrition powder and wooden scoop">
+   <div class="lk-slide lk-slide-burst">
+    <div class="wrap lk-burst-grid">
+     <a class="lk-burst-jar" href="#product" aria-label="Shop INJ Calcium Booster">
+      <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
+     </a>
+     <div class="lk-burst-copy">
+      <h2>Weak Knees?<br>Daily Fatigue?</h2>
+      <div class="lk-pill-outline">Food-based daily calcium powder</div>
+      <div class="lk-pill-solid">Easy Warm-Milk Mix</div>
+      <a class="lk-pill-cta" href="#product">Shop Now</a>
      </div>
     </div>
    </div>
@@ -276,7 +275,7 @@ function home(){
   </article>`).join('')}</div>`}
  </div></section>
  <section class="lk-split-banner lk-reveal" aria-labelledby="whyUseTitle"><div class="wrap lk-split-grid">
-  <div class="lk-split-media"><img src="https://images.pexels.com/photos/8878536/pexels-photo-8878536.jpeg?auto=compress&cs=tinysrgb&w=900" loading="lazy" alt="Woman enjoying a warm healthy drink in a sunlit kitchen"></div>
+  <div class="lk-split-media"><img src="https://images.pexels.com/photos/29764518/pexels-photo-29764518.jpeg?auto=compress&cs=tinysrgb&w=900" loading="lazy" alt="Indian adult practicing morning yoga outdoors"></div>
   <div class="lk-split-copy">
    <p class="lk-kicker-dark">WHY WE USE THIS PRODUCT</p>
    <h2 id="whyUseTitle">Why families choose INJ Calcium Booster every day</h2>
@@ -293,15 +292,15 @@ function home(){
   <div class="lk-head"><div><p class="lk-kicker-dark">WHO IT IS MADE FOR</p><h2 id="audienceTitle">Built for every active stage of life</h2></div><a href="#product">Choose Your Pack →</a></div>
   <div class="lk-aud-grid">
    <article class="lk-aud-card">
-    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/5798516/pexels-photo-5798516.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Adults 30+ and parents in a bright kitchen"></div>
+    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/30043817/pexels-photo-30043817.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Indian adults practicing morning yoga outdoors"></div>
     <div class="lk-aud-body"><span class="lk-aud-tag">30+ Adults &amp; Parents</span><h3>Everyday bone strength</h3><p>Supports daily calcium intake as natural absorption slows down after 30, helping parents stay active and steady.</p></div>
    </article>
    <article class="lk-aud-card">
-    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/7897813/pexels-photo-7897813.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Smiling woman enjoying a warm morning drink"></div>
+    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/29218671/pexels-photo-29218671.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Traditional South Indian mother and daughter portrait"></div>
     <div class="lk-aud-body"><span class="lk-aud-tag">Women’s Wellness</span><h3>Simple daily nourishment</h3><p>An easy warm-milk or water habit designed to support women’s daily nutrition without chalky tablets.</p></div>
    </article>
    <article class="lk-aud-card">
-    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/7903820/pexels-photo-7903820.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Man jogging outdoors in a sunny park"></div>
+    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/30589886/pexels-photo-30589886.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Fit young Indian athlete exercising"></div>
     <div class="lk-aud-body"><span class="lk-aud-tag">Sports &amp; Athletes</span><h3>Active joint &amp; recovery care</h3><p>Clean, food-based nutrition that pairs naturally with regular training, running, and outdoor movement.</p></div>
    </article>
   </div>
