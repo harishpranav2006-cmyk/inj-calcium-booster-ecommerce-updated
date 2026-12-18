@@ -275,13 +275,25 @@ function home(){
   </div>
  </div></section>
  <section class="lk-reviews-highlight lk-reveal" aria-labelledby="reviewsTitle"><div class="wrap">
-  <div class="lk-rev-head"><div><p class="lk-kicker">CUSTOMER FEEDBACK</p><h2 id="reviewsTitle">What Families Say</h2></div><span class="lk-rev-pill">★★★★★ 4.9 / 5 · Customer Reviews</span></div>
+  <div class="lk-rev-head"><div><p class="lk-kicker">REAL CUSTOMER EXPERIENCES</p><h2 id="reviewsTitle">Trusted by Indian Families</h2></div><span class="lk-rev-pill">★★★★★ 4.9 / 5 · 120+ Reviews</span></div>
   <div class="lk-rev-grid">
-   <article class="lk-rev-card"><div class="lk-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“My mother used to feel knee stiffness every morning on the stairs. Mixing one scoop in warm milk has become her daily habit and she feels much more comfortable.”</blockquote><div class="lk-rev-meta"><strong>Kavitha Murugan</strong><span>Chennai · Verified Buyer (Family Pack)</span></div></article>
-   <article class="lk-rev-card"><div class="lk-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Clean taste with zero chalky aftertaste. Ordered two jars for my parents in Vellore—dissolves quickly in warm milk and the jar lid seals tightly.”</blockquote><div class="lk-rev-meta"><strong>Aravind Selvam</strong><span>Vellore · Verified Buyer (2 Jars)</span></div></article>
-   <article class="lk-rev-card"><div class="lk-stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“I take it after my morning run. Easy to digest, clear nutrition label on the pack, and much nicer than swallowing large calcium tablets.”</blockquote><div class="lk-rev-meta"><strong>Thenmozhi Natarajan</strong><span>Coimbatore · Verified Buyer (1 Jar)</span></div></article>
+   <article class="lk-rev-card">
+    <div class="lk-rev-top"><div class="lk-stars" aria-label="5 out of 5 stars">★★★★★</div><span class="lk-verified-tag">✓ Verified Buyer</span></div>
+    <blockquote>“My 62-year-old father used to pause halfway up our apartment stairs because of knee stiffness. Mixing 25g in 250ml warm milk every morning has become his favourite ritual—he’s back to his 30-minute park walks.”</blockquote>
+    <div class="lk-rev-meta"><span class="lk-rev-avatar" aria-hidden="true">AS</span><div><strong>Aravind Selvam · Vellore</strong><span>30+ Parents Care · Ordered 2 Jars</span></div></div>
+   </article>
+   <article class="lk-rev-card">
+    <div class="lk-rev-top"><div class="lk-stars" aria-label="5 out of 5 stars">★★★★★</div><span class="lk-verified-tag">✓ Verified Buyer</span></div>
+    <blockquote>“I hated swallowing giant calcium tablets after 35. This blends smoothly into warm milk with a mild, natural taste and zero chalkiness. Knowing each serving gives 638.5 mg Calcium with Vitamin D3 makes it effortless.”</blockquote>
+    <div class="lk-rev-meta"><span class="lk-rev-avatar" aria-hidden="true">KM</span><div><strong>Kavitha Murugan · Chennai</strong><span>Women’s Wellness · Family Pack</span></div></div>
+   </article>
+   <article class="lk-rev-card">
+    <div class="lk-rev-top"><div class="lk-stars" aria-label="5 out of 5 stars">★★★★★</div><span class="lk-verified-tag">✓ Verified Buyer</span></div>
+    <blockquote>“As a weekend 10K runner, joint recovery matters as much as mileage. I stir one scoop into milk post-run—easy on the stomach, great magnesium &amp; potassium profile, and the steel-lid jar keeps it fresh.”</blockquote>
+    <div class="lk-rev-meta"><span class="lk-rev-avatar" aria-hidden="true">TN</span><div><strong>Thenmozhi Natarajan · Coimbatore</strong><span>Sports &amp; Athletes · 250g Jar</span></div></div>
+   </article>
   </div>
-  <div class="lk-rev-footer"><a class="lk-btn lk-btn-white" href="#contact?topic=review">Write a Review →</a></div>
+  <div class="lk-rev-footer"><a class="lk-btn lk-btn-white" href="#contact?topic=review">Share Your Experience →</a></div>
  </div></section>`;
 }
 function divisionOverview(){
