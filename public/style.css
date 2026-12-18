@@ -1535,3 +1535,4 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-banner-hotspot{position:absolute;z-index:4;border-radius:999px;cursor:pointer}
 .lk-hotspot-nourish{right:11.5%;bottom:13%;width:18%;height:13%}
 .lk-hotspot-prepare{right:19%;bottom:24%;width:18%;height:13%}
+.lk-aud-img{height:auto!important;aspect-ratio:1/1}.lk-aud-img img{height:100%;object-fit:cover;object-position:center top}
