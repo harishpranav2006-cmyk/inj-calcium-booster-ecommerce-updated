@@ -1628,3 +1628,4 @@ footer .footer-grid,footer .footer-bottom{position:relative;z-index:2}
 .lk-hotspot-inside{right:7%;bottom:24.5%;width:24%;height:12%}.lk-hotspot-nourish{right:11.5%;bottom:13%;width:18%;height:13%}.lk-hotspot-prepare{right:19%;bottom:24%;width:18%;height:13%}
 .lk-banner-frame{display:block;width:100%;max-width:100%}.lk-banner-link img{width:100%;height:clamp(260px,43vw,620px);max-height:calc(100svh - 102px);object-fit:cover;object-position:center;display:block}
 .lk-bg-inside{background:#faf0dc}.lk-bg-inside .lk-banner-link img{width:auto;max-width:100%;height:auto;max-height:calc(100svh - 102px);object-fit:contain;margin:0 auto}
+.lk-bg-inside .lk-banner-link img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}.lk-hotspot-inside{right:17.5%;bottom:24.5%;width:18%;height:12%}
