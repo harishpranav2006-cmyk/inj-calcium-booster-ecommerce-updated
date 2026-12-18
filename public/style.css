@@ -1582,3 +1582,14 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-head,.lk-rev-head{margin-bottom:8px}
 .lk-aud-grid,.lk-rev-grid{gap:10px}
 .lk-reviews-highlight{padding:12px 0}
+
+/* === Medium-Sized Uncropped Hero Banners + Pixel-Aligned Hotspots === */
+.lk-banner-slide{text-align:center}
+.lk-bg-inside{background:#fbf0db}
+.lk-bg-nourish{background:#f4ead6}
+.lk-bg-prepare{background:#d7ede0}
+.lk-banner-frame{position:relative;display:inline-block;max-width:100%;vertical-align:top}
+.lk-banner-link{display:block}
+.lk-banner-link img{width:auto;max-width:100%;height:auto;max-height:480px;object-fit:contain;margin:0 auto;display:block}
+@media(max-width:900px){.lk-banner-link img{max-height:360px}}
+@media(max-width:600px){.lk-banner-link img{max-height:240px}}

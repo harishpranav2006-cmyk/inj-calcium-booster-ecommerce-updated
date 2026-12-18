@@ -182,23 +182,29 @@ function home(){
  setTimeout(()=>{initSmoothMotion();initHeroSlider();},0);
  return `<section class="lk-slider" aria-label="Featured highlights">
   <div class="lk-slides" id="lkSlides">
-   <div class="lk-slide lk-banner-slide is-active">
-    <a class="lk-banner-link" href="#product" aria-label="What's Inside INJ Calcium Booster — Shop Now">
-     <img src="/images/banners/hero-inside.jpg" alt="What's Inside INJ Calcium Booster — Calcium, Vitamin D, Magnesium and Minerals">
-    </a>
-    <a class="lk-banner-hotspot lk-hotspot-inside" href="#product" aria-label="Shop Now"></a>
+   <div class="lk-slide lk-banner-slide lk-bg-inside is-active">
+    <div class="lk-banner-frame">
+     <a class="lk-banner-link" href="#product" aria-label="What's Inside INJ Calcium Booster — Shop Now">
+      <img src="/images/banners/hero-inside.jpg" alt="What's Inside INJ Calcium Booster — Calcium, Vitamin D, Magnesium and Minerals">
+     </a>
+     <a class="lk-banner-hotspot lk-hotspot-inside" href="#product" aria-label="Shop Now"></a>
+    </div>
    </div>
-   <div class="lk-slide lk-banner-slide">
-    <a class="lk-banner-link" href="#product" aria-label="Nourish Your Strength — Shop Now">
-     <img src="/images/banners/hero-nourish.jpg" alt="Nourish Your Strength — INJ Calcium Booster natural bone and joint support">
-    </a>
-    <a class="lk-banner-hotspot lk-hotspot-nourish" href="#product" aria-label="Shop Now"></a>
+   <div class="lk-slide lk-banner-slide lk-bg-nourish">
+    <div class="lk-banner-frame">
+     <a class="lk-banner-link" href="#product" aria-label="Nourish Your Strength — Shop Now">
+      <img src="/images/banners/hero-nourish.jpg" alt="Nourish Your Strength — INJ Calcium Booster natural bone and joint support">
+     </a>
+     <a class="lk-banner-hotspot lk-hotspot-nourish" href="#product" aria-label="Shop Now"></a>
+    </div>
    </div>
-   <div class="lk-slide lk-banner-slide">
-    <a class="lk-banner-link" href="#product" aria-label="How to Prepare INJ Calcium Booster — Shop Now">
-     <img src="/images/banners/hero-prepare.jpg" alt="How to Prepare INJ Calcium Booster — Mix 25g powder into 250ml milk">
-    </a>
-    <a class="lk-banner-hotspot lk-hotspot-prepare" href="#product" aria-label="Shop Now"></a>
+   <div class="lk-slide lk-banner-slide lk-bg-prepare">
+    <div class="lk-banner-frame">
+     <a class="lk-banner-link" href="#product" aria-label="How to Prepare INJ Calcium Booster — Shop Now">
+      <img src="/images/banners/hero-prepare.jpg" alt="How to Prepare INJ Calcium Booster — Mix 25g powder into 250ml milk">
+     </a>
+     <a class="lk-banner-hotspot lk-hotspot-prepare" href="#product" aria-label="Shop Now"></a>
+    </div>
    </div>
   </div>
   <div class="lk-slider-controls" aria-label="Hero slide controls">
