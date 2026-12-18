@@ -1663,3 +1663,8 @@ footer .footer-grid,footer .footer-bottom{position:relative;z-index:2}
 .lk-btn:hover,.lk-head-cta:hover,.lk-single-actions .btn:hover,.lk-prod-buy .btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(18,59,42,.24)}
 .lk-slide-arrow:hover,.ann-arrow:hover{transform:scale(1.15)}
 .lk-btn:active,.lk-head-cta:active,.lk-single-actions .btn:active,.lk-prod-buy .btn:active,.lk-slide-arrow:active,.ann-arrow:active{transform:scale(.94)!important;box-shadow:0 2px 8px rgba(18,59,42,.18)}
+
+/* === Zero Image Cropping Override === */
+.lk-banner-link img,.lk-bg-inside .lk-banner-link img{width:100%;height:auto;max-height:calc(100svh - 136px);object-fit:fill;display:block}
+@keyframes heroVideoPan{0%{transform:scale(1)}50%{transform:scale(1.025)}100%{transform:scale(1)}}
+.lk-split-media img{width:100%;height:auto;max-height:430px;object-fit:contain;border-radius:8px}
