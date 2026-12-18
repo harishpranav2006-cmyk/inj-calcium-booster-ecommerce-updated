@@ -271,7 +271,7 @@ function home(){
     <div class="lk-aud-body"><span class="lk-aud-tag">30+ Adults &amp; Parents</span><h3>Everyday bone strength</h3><p>Supports daily calcium intake as natural absorption slows down after 30, helping parents stay active and steady.</p></div>
    </article>
    <article class="lk-aud-card">
-    <div class="lk-aud-img"><img src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=800" loading="lazy" alt="Preparing natural green calcium nutrition drink in a bowl"></div>
+    <div class="lk-aud-img"><img src="/images/people/women.jpg" loading="lazy" alt="Indian woman enjoying warm INJ Calcium Booster milk in a sunlit kitchen"></div>
     <div class="lk-aud-body"><span class="lk-aud-tag">Women’s Wellness</span><h3>Simple daily nourishment</h3><p>An easy warm-milk or water habit designed to support women’s daily nutrition without chalky tablets.</p></div>
    </article>
    <article class="lk-aud-card">
