@@ -1540,3 +1540,18 @@ main h1,main h2,main h3,main h4,.lk-morning-copy h1,.lk-campaign-title,.lk-burst
 .lk-banner-link img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
 .lk-split-media{padding:0;border:0;background:transparent}.lk-split-media img{width:100%;height:380px;max-height:none;object-fit:cover;border-radius:8px}
 .lk-rev-top{display:flex;justify-content:space-between;align-items:center;gap:8px}.lk-verified-tag{font-size:11.5px;font-weight:700;color:#1f5a3d;background:#dceedb;padding:3px 9px;border-radius:999px}.lk-rev-meta{display:flex;align-items:center;gap:12px}.lk-rev-avatar{width:38px;height:38px;border-radius:50%;background:#123b2a;color:#fff;font-size:12.5px;font-weight:700;display:grid;place-items:center;flex-shrink:0}
+
+/* === Ultra-Tight Edge-to-Edge Spacing Fix === */
+.wrap{width:min(1560px,calc(100% - 24px))}
+.lk-products{padding:10px 0}
+.lk-single-product{grid-template-columns:.62fr 1.38fr;gap:20px;padding:12px 16px}
+.lk-single-media{padding:10px;background:#fff}
+.lk-single-media img{height:240px;max-height:240px;object-fit:contain;margin:auto}
+.lk-split-banner{padding:14px 0}
+.lk-split-grid{gap:20px}
+.lk-audience{padding:14px 0}
+.lk-head,.lk-rev-head{margin-bottom:10px}
+.lk-aud-grid,.lk-rev-grid{gap:12px}
+.lk-aud-body{padding:12px}
+.lk-reviews-highlight{padding:16px 0}
+.lk-reviews-highlight .lk-rev-grid{margin-bottom:12px}
