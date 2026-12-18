@@ -188,7 +188,7 @@ function home(){
       <a class="lk-morning-jar" href="#product" aria-label="Shop INJ Calcium Booster">
        <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
       </a>
-      <img class="lk-morning-milk" src="https://images.pexels.com/photos/4127704/pexels-photo-4127704.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Fresh glass of milk">
+      <img class="lk-morning-milk" src="https://images.pexels.com/photos/8474184/pexels-photo-8474184.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Natural green nutrition powder and spoon">
      </div>
      <div class="lk-morning-copy">
       <h1>Shake Up<br>Your Morning</h1>
@@ -202,7 +202,7 @@ function home(){
      <h2 class="lk-campaign-title">Scoop. Stir. Sip.</h2>
      <div class="lk-campaign-stage">
       <div class="lk-campaign-side-photo">
-       <img src="https://images.pexels.com/photos/4127704/pexels-photo-4127704.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Fresh glass of warm milk">
+       <img src="https://images.pexels.com/photos/5078587/pexels-photo-5078587.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Natural green calcium nutrition powder with scooper">
       </div>
       <a class="lk-campaign-jar" href="#product" aria-label="Shop INJ Calcium Booster">
        <img src="/images/product-studio-light.webp" alt="INJ Calcium Booster Jar">
